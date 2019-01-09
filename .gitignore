@@ -1,2 +1,4 @@
 *.pem
 .idea
+config.bat
+node_modules
