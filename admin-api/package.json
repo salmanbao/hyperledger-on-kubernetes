@@ -4,7 +4,7 @@
   "description": "A REST api for managing Fabric",
   "main": "app.js",
   "scripts": {
-    "start": "node app.js"
+    "start": "node init && node app.js"
   },
   "engines": {
     "node": ">=8.9.4 <9.0",
